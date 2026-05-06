@@ -1,0 +1,92 @@
+{
+    "id": "16e5bf1f-3b39-433a-b76d-29904987f3c6",
+    "created_at": "2026-05-06T14:33:18Z",
+    "update_at": "2026-05-06T14:34:23Z",
+    "global_timeout": 90,
+    "tunnel_name": "",
+    "start_time": "2026-05-06T14:33:43Z",
+    "end_time": "2026-05-06T14:34:23Z",
+    "summary": {
+        "total_time": 40000000000,
+        "execution_time": 40000000000,
+        "total_tasks": 1,
+        "build_time_consumed": 40000000000,
+        "jobTestExecutionTime": "4s",
+        "failed_tasks": 0,
+        "total_stage_info": {
+            "prerun": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 1
+            },
+            "scenario": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 1
+            },
+            "test_discovery": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 1
+            }
+        },
+        "status": "completed",
+        "job_link": "https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=16e5bf1f-3b39-433a-b76d-29904987f3c6"
+    },
+    "tasks": [
+        {
+            "id": "HYPL-3092209-1778078021619585974OSH",
+            "os": "linux",
+            "status": "completed",
+            "remark": "completed",
+            "debug": false,
+            "created_at": "2026-05-06T14:33:41Z",
+            "update_at": "2026-05-06T14:34:23Z",
+            "start_time": "2026-05-06T14:33:43Z",
+            "end_time": "2026-05-06T14:34:23Z",
+            "group_number": 1,
+            "stages": [
+                {
+                    "id": "f42bbb5b-18ee-4edd-a5f1-9b25d4efcfb8",
+                    "type": "prerun",
+                    "status": "completed",
+                    "name": "pre",
+                    "iteration": 0,
+                    "link": "pre.log",
+                    "created_at": "2026-05-06T14:33:48Z",
+                    "started_at": "2026-05-06T14:33:48Z",
+                    "updated_at": "2026-05-06T14:33:52Z",
+                    "order": 3,
+                    "task_number": 1
+                },
+                {
+                    "id": "4def37ee-0e20-46ec-bde7-e7f84335a4bb",
+                    "type": "test_discovery",
+                    "status": "completed",
+                    "name": "discovery",
+                    "iteration": 0,
+                    "link": "discovery.log",
+                    "created_at": "2026-05-06T14:33:52Z",
+                    "started_at": "2026-05-06T14:33:52Z",
+                    "updated_at": "2026-05-06T14:33:52Z",
+                    "order": 4,
+                    "task_number": 1
+                },
+                {
+                    "id": "6c824806-cb3a-45f0-b7a7-d91bf9089afe",
+                    "type": "scenario",
+                    "status": "completed",
+                    "name": "\\\"xml/single.xml\\\"",
+                    "iteration": 0,
+                    "link": "command.1.0.log",
+                    "created_at": "2026-05-06T14:33:52Z",
+                    "started_at": "2026-05-06T14:33:53Z",
+                    "updated_at": "2026-05-06T14:34:19Z",
+                    "order": 5,
+                    "task_number": 1
+                }
+            ]
+        }
+    ],
+    "test_ids": null
+}
